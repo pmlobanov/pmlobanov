@@ -20,16 +20,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!---Для подробной версии-->
-
-<h3 align="center">My stats:</h3>
-
-<div align="center">
-
-  <img src="https://ghstats.dev/api/langs?username=pmlobanov&theme=nord&layout=donut" alt="Top Languages" />
-
-  <br/>
-
-  <img src="https://ghstats.dev/api/card?username=pmlobanov&theme=nord&border_radius=5&size=compact" alt="GitHub Stats" />
-
-</div>
-
